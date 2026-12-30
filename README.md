@@ -2,19 +2,21 @@
 
 # 叙衍工作室
 
-**Narrative-Studio**　·　**5.2.0 正式定稿版**　·　Windows x64
+**Narrative-Studio**　·　**5.2.0 正式版（闭源保护修订）**　·　Windows x64
 
 在 Codex 中完成剧本拆解、资产设计、视频分镜与剪映草稿制作。
 
 ### [⬇ 下载 Windows 用户安装包](https://github.com/farsedr/Narrative-Studio-Download/releases/latest/download/Narrative-Studio_Windows.zip)　 · 　[下载中文安装说明](https://github.com/farsedr/Narrative-Studio-Download/releases/latest/download/Narrative-Studio_Install.html)
 
-ZIP · 80.55 MiB　　　　　HTML · 22.07 KiB
+ZIP · 80.95 MiB　　　　　HTML · 23.02 KiB
 
 无需登录 GitHub 即可下载　｜　制作功能需离线激活
 
 </div>
 
 ---
+
+本次修订加强了内部资料保护，改进了异常退出和授权到期后的临时文件清理。版本号仍为 **5.2.0**，请用下方 SHA-256 区分新旧安装包。
 
 ## 首次安装
 
@@ -26,16 +28,16 @@ ZIP · 80.55 MiB　　　　　HTML · 22.07 KiB
 ## 下载与使用提示
 
 - **查看手册**　单独下载的安装说明可用浏览器打开。要跳转到完整使用手册和支持章节，请打开解压目录中的安装说明，并保留文件相对位置。
-- **已有旧版**　如果安装助手提示同名版本内容不同，请先备份，再按安装说明中的迁移指引操作。
-- **识别安装包**　GitHub 自动列出的两个 Source code 压缩包只含本下载页。请使用页面上方的 Windows 用户安装包。
+- **已有旧版**　请先备份，按解压目录中安装说明的「迁移说明」处理同名版本冲突。
+- **识别安装包**　GitHub 自动列出的两个 Source code 压缩包只含标签创建时的旧版下载页。请使用页面上方的 Windows 用户安装包。
 
 <details>
-<summary><strong>核对 5.2.0 定稿文件的 SHA-256</strong></summary>
+<summary><strong>核对 5.2.0 修订版文件的 SHA-256</strong></summary>
 
 | 文件 | SHA-256 |
 | --- | --- |
-| Windows 安装包 | `034EC11A8018CB2C12F0C737D4B419F43018FAB988877CED52A6310FB998A705` |
-| 中文安装说明 | `13EEBF643232A1201B8F1922C9AB173786B6DB42D021010F15E2504A9A095941` |
+| Windows 安装包 | `150C7BD32A706E11FF05934DD0EE155E7887FA36B784C7A5C2CC329D11DAE4DF` |
+| 中文安装说明 | `4AF485632EE1B3BD95FA40FACC1ABA1F721A6C6EAA7919CB549D90820AA80B8F` |
 
 </details>
 
