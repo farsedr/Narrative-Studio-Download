@@ -2,13 +2,13 @@
 
 # 叙衍工作室
 
-**Narrative-Studio 5.2.0**　·　Dreama 官方技能融合版　·　Windows x64
+**Narrative-Studio 5.2.0**　·　Dreama 自动调度与运行保护版　·　Windows x64
 
 在 Codex 中完成剧本拆解、资产设计、视频分镜与剪映草稿制作。
 
 ### [⬇ 下载 Windows 用户安装包](https://github.com/farsedr/Narrative-Studio-Download/releases/latest/download/Narrative-Studio_Windows.zip)　 · 　[下载中文安装说明](https://github.com/farsedr/Narrative-Studio-Download/releases/latest/download/Narrative-Studio_Install.html)
 
-ZIP · 82.10 MiB　　　　　HTML · 23.70 KiB
+ZIP · 82.28 MiB　　　　　HTML · 24.37 KiB
 
 无需登录 GitHub 即可下载　｜　制作功能需离线激活
 
@@ -16,7 +16,16 @@ ZIP · 82.10 MiB　　　　　HTML · 23.70 KiB
 
 ---
 
-本次更新将 Dreama 官方技能融入叙衍工作室，适配 Dreama CLI 3.0.3。在 Codex 中只需调用叙衍工作室，无需单独安装或调用 dreama-standalone。版本号仍为 **5.2.0**，可用下方 SHA-256 区分新旧文件。
+新版适配 Dreama CLI 3.0.3。只需在 Codex 中调用叙衍工作室，工作室就会按当前制作步骤提供剧梦操作指引，无需单独安装或调用 dreama-standalone。
+
+## 本次更新
+
+- **任务指引**　建项、资产设计、分镜、引用与交付会分别提供当前步骤的建议。只读检查、预演、平台写入和付费生成分别核对权限。
+- **运行保护**　核心资料和业务脚本按需在内存中读取，减少临时文件中的明文。加强异常中断后的清理。
+- **离线授权**　授权到期会停止本地制作任务。已提交到平台的任务可能继续执行，请先核对平台回执和费用，避免重复提交。
+- **兼容修正**　修复从项目目录启动分镜预演时的路径处理问题，更新剪映草稿的依赖校验。
+
+版本号仍为 **5.2.0**。如已下载过同名文件，请核对下方的 SHA-256。
 
 ## 首次安装
 
@@ -36,8 +45,8 @@ ZIP · 82.10 MiB　　　　　HTML · 23.70 KiB
 
 | 文件 | SHA-256 |
 | --- | --- |
-| Windows 安装包 | `7F4293A910A0B829D6D860E4A3E7D90D64FA80506E690A38C4110EF49337B7BE` |
-| 中文安装说明 | `B60E397CE79BC64D16BF6FEAD2F6E9686AFE07310B5D84192C8230AEF6E4CE69` |
+| Windows 安装包 | `DFB5FFFCA1A885A1032F03C98F1A8F64E594CD7CB3B900AA7573D29CEF171BEE` |
+| 中文安装说明 | `BB0D458F7D4001D90176C637BADECEE098ADA2AC9768AF5546462FB1582B058E` |
 
 </details>
 
